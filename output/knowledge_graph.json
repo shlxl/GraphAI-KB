@@ -1,0 +1,66 @@
+{
+    "nodes": [
+        {
+            "id": "GraphRAG 个人知识库项目研究",
+            "label": "以大模型驱动的知识图谱为核心的个人知识库系统：架构、实现与未来展望",
+            "type": "Note"
+        },
+        {
+            "id": "arX",
+            "label": "arX",
+            "type": "Entity"
+        },
+        {
+            "id": "Graph",
+            "label": "Graph",
+            "type": "Entity"
+        },
+        {
+            "id": "for",
+            "label": "for",
+            "type": "Entity"
+        },
+        {
+            "id": "IBM",
+            "label": "IBM",
+            "type": "Entity"
+        },
+        {
+            "id": "graph",
+            "label": "graph",
+            "type": "Entity"
+        },
+        {
+            "id": "example",
+            "label": "我的第一篇笔记",
+            "type": "Note"
+        }
+    ],
+    "links": [
+        {
+            "source": "GraphRAG 个人知识库项目研究",
+            "target": "arX",
+            "label": "contains"
+        },
+        {
+            "source": "GraphRAG 个人知识库项目研究",
+            "target": "Graph",
+            "label": "contains"
+        },
+        {
+            "source": "GraphRAG 个人知识库项目研究",
+            "target": "for",
+            "label": "contains"
+        },
+        {
+            "source": "GraphRAG 个人知识库项目研究",
+            "target": "IBM",
+            "label": "contains"
+        },
+        {
+            "source": "GraphRAG 个人知识库项目研究",
+            "target": "graph",
+            "label": "contains"
+        }
+    ]
+}
